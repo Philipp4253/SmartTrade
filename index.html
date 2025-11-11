@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AI Trading Assistant Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="/static/styles.css" rel="stylesheet">
+  <link rel="icon" href="/favicon.ico">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI Trading Assistant</h1>
+      <p class="subtitle">Ask AI about the market. Get sentiment and quick advice.</p>
+    </header>
+
+    <section class="card input-card">
+      <div class="row">
+        <input id="symbol" class="input" placeholder="Symbol (e.g., EUR/USD, AAPL) — optional">
+      </div>
+      <div class="row">
+        <input id="query" class="input" placeholder="Ask AI about market (e.g., Analyze EUR/USD for today)">
+      </div>
+      <div class="actions">
+        <button id="analyzeBtn" class="btn">Analyze</button>
+        <button id="exampleBtn" class="btn ghost">Try example</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>AI Advice</h3>
+        <pre id="advice" class="advice">Ask something to see advice here.</pre>
+      </div>
+      <div class="card">
+        <div class="row space-between">
+          <h3>Market Sentiment</h3>
+          <span id="sentimentBadge" class="badge">Neutral</span>
+        </div>
+        <canvas id="chart" height="140"></canvas>
+      </div>
+    </section>
+
+    <footer>
+      <span id="ts"></span>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

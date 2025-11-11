@@ -1,0 +1,5 @@
+Команды по запуску SmartTrade-AI-Assistant:
+
+1. cd "C:\Telegram bots\SmartTrade-AI-Assistant"
+2. pip install -r requirements.txt
+3. uvicorn backend.main:app --reload --port 8000
